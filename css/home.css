@@ -49,6 +49,15 @@
 .card--eagl .card__head, .card--eagl .card__plate,
 .card--labelcaster .card__head, .card--labelcaster .card__plate { border-bottom-color: rgba(255, 255, 255, 0.1); }
 .card--tpnl        { --brand: #EEF3DA; --brand-ink: #172006; --brand-sub: #4E6B17; }
+.card--serveriq    { --brand: #23272B; --brand-ink: #FFFFFF; --brand-sub: #F57D3D; }
+.card--serveriq .card__head, .card--serveriq .card__plate { border-bottom-color: rgba(255, 255, 255, 0.1); }
+@media (min-width: 761px) {
+  .work > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .work > li:last-child:nth-child(odd) .card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr; }
+  .work > li:last-child:nth-child(odd) .card__head { grid-column: 1 / -1; }
+  .work > li:last-child:nth-child(odd) .card__plate { border-bottom: 0; }
+  .work > li:last-child:nth-child(odd) .card__body { padding: var(--s-6); }
+}
 .card__plate svg { width: 100%; height: 100%; transition: transform var(--slow) var(--ease-out); }
 .card:hover .card__plate svg { transform: scale(1.04); }
 

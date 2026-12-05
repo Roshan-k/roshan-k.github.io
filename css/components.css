@@ -353,3 +353,4 @@ body.is-locked { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .card:hover .laptop { transform: translate(-50%, -50%); } }
 
 .plate--device.plate--chartvps { --screen: #F2EEEB; background: #F8F4F0; }
+.plate--device.plate--serveriq { --screen: #17191C; background: #23272B; }

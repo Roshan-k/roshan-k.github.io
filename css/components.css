@@ -357,3 +357,6 @@ body.is-locked { overflow: hidden; }
 .plate--device.plate--inflow { --screen: #F7F7FB; background: #1A2136; }
 .plate--inflow .laptop__screen { aspect-ratio: 1440 / 940; }
 .plate--inflow .laptop__screen img { height: 100%; object-fit: cover; object-position: 50% 0; }
+.plate--device.plate--peach { --screen: #F8F7F6; background: #2B1F1D; }
+.plate--peach .laptop__screen { aspect-ratio: 1440 / 940; }
+.plate--peach .laptop__screen img { height: 100%; object-fit: cover; object-position: 50% 0; }

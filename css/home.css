@@ -53,6 +53,8 @@
 .card--serveriq .card__head, .card--serveriq .card__plate { border-bottom-color: rgba(255, 255, 255, 0.1); }
 .card--inflow      { --brand: #1A2136; --brand-ink: #FFFFFF; --brand-sub: #B99BFF; }
 .card--inflow .card__head, .card--inflow .card__plate { border-bottom-color: rgba(255, 255, 255, 0.1); }
+.card--peach       { --brand: #2B1F1D; --brand-ink: #FFFFFF; --brand-sub: #F09A85; }
+.card--peach .card__head, .card--peach .card__plate { border-bottom-color: rgba(255, 255, 255, 0.1); }
 @media (min-width: 761px) {
   .work > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .work > li:last-child:nth-child(odd) .card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr; }

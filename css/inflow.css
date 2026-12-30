@@ -87,6 +87,9 @@
 .if .sq-hero__grid > div:first-child > .sq-hero__top, .if .sq-hero__grid > div:first-child > h1, .if .sq-hero__grid > div:first-child > .sq-hero__say { grid-column: 1; }
 .if .sq-hero__grid > div:first-child > .sq-hero__lede { grid-column: 1; }
 .if .sq-hero__grid > div:first-child > .sq-facts { grid-column: 2; grid-row: 2 / span 3; align-self: end; }
+.if .sq-hero__grid > div:first-child > .if-demo { grid-column: 1 / -1; }
+.if-demo { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); margin-top: var(--s-6); }
+.if-demo p { color: var(--sq-muted); font-size: 0.9375rem; }
 @media (max-width: 1080px) {
   .if .sq-hero__grid > div:first-child { display: block; }
 }
